@@ -12,7 +12,7 @@
         {
             "action": "route",
             "domain_regex": [
-                ".*\\.ru$",
+                ".*\\1.ru$",
                 ".*\\.su$",
                 ".*\\.xn--p1ai$"
             ],
