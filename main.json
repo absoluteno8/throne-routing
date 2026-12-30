@@ -5,7 +5,7 @@
     "rules": [
         {
             "action": "hijack-dns",
-            "name": "dns-hijack",
+            "name": "Route DNS",
             "protocol": "dns",
             "type": "custom"
         },
