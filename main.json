@@ -1,1 +1,39 @@
-throne://route/eyJkZWZhdWx0X291dGJvdW5kIjoicHJveHkiLCJraW5kIjoidGhyb25lLXJvdXRlLXByb2ZpbGUiLCJuYW1lIjoiQnlwYXNzIEJvZ29ucyIsInJ1bGVzIjpbeyJhY3Rpb24iOiJoaWphY2stZG5zIiwibmFtZSI6ImRucy1oaWphY2siLCJwcm90b2NvbCI6ImRucyIsInR5cGUiOiJjdXN0b20ifSx7ImFjdGlvbiI6InJvdXRlIiwiZG9tYWluX3JlZ2V4IjpbIi4qXFwucnUkIiwiLipcXC5zdSQiLCIuKlxcLnhuLS1wMWFpJCJdLCJuYW1lIjoiU2ltcGxlIEFkZHJlc3MgQnlwYXNzIiwib3V0Ym91bmQiOiJkaXJlY3QiLCJydWxlX3NldCI6WyJnZW9pcC1ydSIsImdlb2lwLXByaXZhdGUiLCJnZW9zaXRlLWNhdGVnb3J5LXJ1Il0sInR5cGUiOiJzaW1wbGVfYWRkcmVzc19ieXBhc3MifSx7ImFjdGlvbiI6InJvdXRlIiwibmFtZSI6IlNpbXBsZSBQcm9jZXNzIE5hbWUgQnlwYXNzIiwib3V0Ym91bmQiOiJkaXJlY3QiLCJwcm9jZXNzX25hbWUiOlsiM3Byb3h5LmV4ZSJdLCJ0eXBlIjoic2ltcGxlX3Byb2Nlc3NfbmFtZV9ieXBhc3MifV0sInYiOjF9{"default_outbound":"proxy","kind":"throne-route-profile","name":"Bypass Bogons","rules":[{"action":"hijack-dns","name":"dns-hijack","protocol":"dns","type":"custom"},{"action":"route","domain_regex":[".*\\.ru$",".*\\.su$",".*\\.xn--p1ai$"],"name":"Simple Address Bypass","outbound":"direct","rule_set":["geoip-ru","geoip-private","geosite-category-ru"],"type":"simple_address_bypass"},{"action":"route","name":"Simple Process Name Bypass","outbound":"direct","process_name":["3proxy.exe"],"type":"simple_process_name_bypass"}],"v":1}
+{
+    "default_outbound": "proxy",
+    "kind": "throne-route-profile",
+    "name": "Bypass Bogons",
+    "rules": [
+        {
+            "action": "hijack-dns",
+            "name": "dns-hijack",
+            "protocol": "dns",
+            "type": "custom"
+        },
+        {
+            "action": "route",
+            "domain_regex": [
+                ".*\\.ru$",
+                ".*\\.su$",
+                ".*\\.xn--p1ai$"
+            ],
+            "name": "Simple Address Bypass",
+            "outbound": "direct",
+            "rule_set": [
+                "geoip-ru",
+                "geoip-private",
+                "geosite-category-ru"
+            ],
+            "type": "simple_address_bypass"
+        },
+        {
+            "action": "route",
+            "name": "Simple Process Name Bypass",
+            "outbound": "direct",
+            "process_name": [
+                "3proxy.exe"
+            ],
+            "type": "simple_process_name_bypass"
+        }
+    ],
+    "v": 1
+}
