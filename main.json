@@ -1,7 +1,7 @@
 {
     "default_outbound": "proxy",
     "kind": "throne-route-profile",
-    "name": "Bypass Bogons 1",
+    "name": "Bypass Bogons",
     "rules": [
         {
             "action": "hijack-dns",
@@ -12,7 +12,7 @@
         {
             "action": "route",
             "domain_regex": [
-                ".*\\1.ru$",
+                ".*\\.ru$",
                 ".*\\.su$",
                 ".*\\.xn--p1ai$"
             ],
